@@ -44,9 +44,9 @@ export interface Settings {
 }
 
 export const PRESETS: { name: string; colors: Colors }[] = [
+  { name: 'Dusty Rose', colors: { bg: '#f5e6e4', card: '#fffaf9', accent: '#b85f6e', text: '#4d3236' } },
   { name: 'Cream & Cocoa', colors: { bg: '#f6efe3', card: '#fffdf7', accent: '#b5694a', text: '#4a3428' } },
   { name: 'Sage Garden', colors: { bg: '#e7eee2', card: '#fbfdf8', accent: '#5f8a66', text: '#33402f' } },
-  { name: 'Dusty Rose', colors: { bg: '#f5e6e4', card: '#fffaf9', accent: '#b85f6e', text: '#4d3236' } },
   { name: 'Night Lamp', colors: { bg: '#2b2420', card: '#3a312b', accent: '#e0a458', text: '#f3e6d3' } },
 ];
 
